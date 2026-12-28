@@ -19,7 +19,7 @@
 
 ## 安装准备
 
-[English](./README.md#setup) · [↑ 返回顶部](#start)
+[English](./README.md#setup) 
 
 GPTK 使用 Wine 运行 Windows 程序，并通过 Apple 的 D3DMetal 转译 DirectX 11 和 12 图形调用。在这套配置下，依赖 AVX、AVX2、反作弊软件或某些数字版权管理系统的游戏可能无法运行。
 
@@ -42,7 +42,7 @@ arch -x86_64 zsh
 
 ## 安装 Homebrew
 
-[English](./README.md#brew) · [↑ 返回顶部](#start)
+[English](./README.md#brew)
 
 可保留 `/opt/homebrew` 下的 Apple 芯片版 Homebrew。本教程使用 `/usr/local/bin/brew` 下的 Intel 版。若已安装 Intel 版，请跳过安装命令，否则请从下列来源中**任选一个**。
 
@@ -77,7 +77,7 @@ which brew
 
 ## 构建与配置 GPTK
 
-[English](./README.md#build) · [↑ 返回顶部](#start)
+[English](./README.md#build) 
 
 添加 Apple 的 Homebrew 软件仓库（tap）。
 
@@ -114,7 +114,7 @@ cp "$GPTK_VOLUME"/gameportingtoolkit* /usr/local/bin/
 
 ## 创建 Wine 前缀
 
-[English](./README.md#prefix) · [↑ 返回顶部](#start)
+[English](./README.md#prefix)
 
 Wine 前缀是存放虚拟 Windows C 盘和注册表的文件夹。本教程用 `~/my-game-prefix` 安装 Steam 和独立游戏。
 
@@ -128,8 +128,7 @@ WINEPREFIX=~/my-game-prefix "$(brew --prefix game-porting-toolkit)/bin/wine64" w
 
 ## Steam
 
-[English](./README.md#steam) · [↑ 返回顶部](#start)
-
+[English](./README.md#steam) 
 将 [Windows 安装程序](https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe) 保存到「下载」文件夹。执行第一条命令并完成安装，再执行第二条命令启动 Steam 并登录。
 
 ```sh
@@ -158,7 +157,7 @@ MTL_HUD_ENABLED=1 WINEESYNC=1 WINEPREFIX=~/my-game-prefix \
 
 ## 战网
 
-[English](./README.md#battle) · [↑ 返回顶部](#start)
+[English](./README.md#battle) 
 
 在原作者的环境中，macOS 首选语言为非英语时，战网会反复崩溃。若遇到此问题，请在**系统设置 → 通用 → 语言与地区**中将英语设为首选语言，然后重启 Mac。
 
@@ -195,7 +194,7 @@ arch -x86_64 gameportingtoolkit-no-hud ~/battle-prefix 'C:\Program Files (x86)\D
 
 ## 启动游戏
 
-[English](./README.md#launch) · [↑ 返回顶部](#start)
+[English](./README.md#launch) 
 
 在「访达」中打开虚拟 C 盘。如果是免安装游戏，请复制整个游戏文件夹。将下方示例中的 `C:\Games\Example\Game.exe` 替换为游戏可执行文件的 Windows 路径。
 
@@ -231,7 +230,7 @@ gameportingtoolkit ~/my-game-prefix winecfg
 
 ## 常见问题
 
-[English](./README.md#fixes) · [↑ 返回顶部](#start)
+[English](./README.md#fixes) 
 
 ### Windows 内部版本号 19042
 
@@ -260,7 +259,7 @@ WINEPREFIX=~/my-game-prefix "$(brew --prefix game-porting-toolkit)/bin/wineserve
 
 ## 游戏兼容性
 
-[English](./README.md#games) · [↑ 返回顶部](#start)
+[English](./README.md#games) 
 
 以下 38 条记录沿用原文评级。**完美**表示未报告问题，**可玩**表示存在限制但可以游玩，**能运行**仅表示可以启动。游戏更新和硬件差异都可能影响结果。
 
