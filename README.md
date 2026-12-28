@@ -19,7 +19,6 @@ Set up Apple’s Game Porting Toolkit (GPTK), sign in to Steam or Battle.net, an
 
 ## Setup
 
-[简体中文](./README.zh-CN.md#setup) 
 
 GPTK combines Wine with Apple’s D3DMetal to run Windows software and translate DirectX 11 and 12 graphics calls. Games that require AVX or AVX2, anti-cheat software or certain DRM systems may fail on this setup.
 
@@ -42,7 +41,6 @@ Run the rest of the guide in that shell. Repeat `arch -x86_64 zsh` whenever you 
 
 ## Homebrew
 
-[简体中文](./README.zh-CN.md#brew) 
 
 Keep any Apple silicon installation in `/opt/homebrew`. This guide uses the Intel installation at `/usr/local/bin/brew`. If it already exists, skip the installer. Otherwise, choose **one** source.
 
@@ -77,7 +75,6 @@ Expect `x86_64` and `/usr/local/bin/brew`, in that order. If the path is wrong, 
 
 ## Build GPTK
 
-[简体中文](./README.zh-CN.md#build)
 
 Add Apple’s Homebrew repository (tap).
 
@@ -114,7 +111,6 @@ cp "$GPTK_VOLUME"/gameportingtoolkit* /usr/local/bin/
 
 ## Wine prefix
 
-[简体中文](./README.zh-CN.md#prefix)
 
 A Wine prefix is a folder containing a virtual Windows C: drive and registry. This guide uses `~/my-game-prefix` for Steam and standalone games.
 
@@ -128,7 +124,6 @@ In **Wine configuration**, choose **Windows 10 → Apply → OK**. If no window 
 
 ## Steam
 
-[简体中文](./README.zh-CN.md#steam)
 
 Save the [Windows installer](https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe) to Downloads. Run the first command, finish installation, then use the second command to launch Steam and sign in.
 
@@ -158,7 +153,6 @@ The original author also tried copying `config`, `registry.vdf` and `userdata` f
 
 ## Battle.net
 
-[简体中文](./README.zh-CN.md#battle) 
 
 On the original setup, Battle.net crashed when the primary macOS language was not English. If you encounter this, set English as the primary language in **System Settings → General → Language & Region**, then restart your Mac.
 
@@ -195,7 +189,6 @@ arch -x86_64 gameportingtoolkit-no-hud ~/battle-prefix 'C:\Program Files (x86)\D
 
 ## Launch a game
 
-[简体中文](./README.zh-CN.md#launch) 
 
 Open the virtual C: drive in Finder. For a portable game, copy the entire game folder here. In the examples below, replace `C:\Games\Example\Game.exe` with the Windows path to your executable.
 
@@ -231,7 +224,6 @@ gameportingtoolkit ~/my-game-prefix winecfg
 
 ## Troubleshooting
 
-[简体中文](./README.zh-CN.md#fixes) 
 
 ### Windows build 19042
 
@@ -260,7 +252,6 @@ WINEPREFIX=~/my-game-prefix "$(brew --prefix game-porting-toolkit)/bin/wineserve
 
 ## Game compatibility
 
-[简体中文](./README.zh-CN.md#games)
 
 These 38 entries preserve the original reports. **Perfect** means no issues were reported, **Playable** means the game was playable with limitations, and **Runs** only confirms that it started. Results may vary with game updates and hardware.
 
